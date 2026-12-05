@@ -4,7 +4,7 @@
     "url": "https://github.com/mattpocock/skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
     "lang": "Shell",
-    "stars": "338909 stars",
+    "stars": "339668 stars",
     "topics": []
   },
   {
@@ -12,7 +12,7 @@
     "url": "https://github.com/bitcoin/bitcoin",
     "desc": "Bitcoin Core integration/staging tree",
     "lang": "C++",
-    "stars": "90863 stars",
+    "stars": "91076 stars",
     "topics": [
       "bitcoin",
       "c-plus-plus",
@@ -26,7 +26,7 @@
     "url": "https://github.com/thesysdev/openui",
     "desc": "The Open Standard for Generative UI",
     "lang": "TypeScript",
-    "stars": "16693 stars",
+    "stars": "17323 stars",
     "topics": [
       "ag-ui",
       "agent",
@@ -45,7 +45,7 @@
     "url": "https://github.com/andrewyng/openworker",
     "desc": "<h1 align=\"center\">OpenWorker</h1> <p align=\"center\"><strong>A Desktop App for everyday work.<br>A Harness SDK to power your AI ideas.</strong></p>",
     "lang": "Python",
-    "stars": "20169 stars",
+    "stars": "20479 stars",
     "topics": []
   },
   {
@@ -53,7 +53,7 @@
     "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
     "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
     "lang": "Unknown",
-    "stars": "21191 stars",
+    "stars": "21338 stars",
     "topics": [
       "awesome-list",
       "brasil",
@@ -69,7 +69,7 @@
     "url": "https://github.com/ravindu644/Droidspaces-OSS",
     "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
     "lang": "Kotlin",
-    "stars": "2869 stars",
+    "stars": "3129 stars",
     "topics": [
       "android",
       "containerization",
@@ -82,11 +82,32 @@
     ]
   },
   {
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": "7251 stars",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-penetration-testing",
+      "autonomous-exploit-testing",
+      "cybersecurity",
+      "generative-ai",
+      "hacking",
+      "langchain",
+      "langgraph",
+      "llm",
+      "pentest",
+      "pentesting"
+    ]
+  },
+  {
     "name": "Infisical/infisical",
     "url": "https://github.com/Infisical/infisical",
     "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "lang": "TypeScript",
-    "stars": "31081 stars",
+    "stars": "31437 stars",
     "topics": [
       "acme",
       "agents",
@@ -115,7 +136,7 @@
     "url": "https://github.com/cursor/plugins",
     "desc": "Cursor plugin specification and official plugins",
     "lang": "TypeScript",
-    "stars": "21511 stars",
+    "stars": "21693 stars",
     "topics": []
   },
   {
@@ -123,7 +144,7 @@
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "desc": "Chrome DevTools for coding agents",
     "lang": "TypeScript",
-    "stars": "60438 stars",
+    "stars": "60660 stars",
     "topics": [
       "browser",
       "chrome",
@@ -140,7 +161,7 @@
     "url": "https://github.com/TauricResearch/TradingAgents",
     "desc": "TradingAgents: Towards Agentic Finance Research",
     "lang": "TypeScript",
-    "stars": "124712 stars",
+    "stars": "125209 stars",
     "topics": [
       "agent",
       "finance",

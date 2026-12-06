@@ -1,113 +1,10 @@
 [
   {
-    "name": "mattpocock/skills",
-    "url": "https://github.com/mattpocock/skills",
-    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-    "lang": "Shell",
-    "stars": "339668 stars",
-    "topics": []
-  },
-  {
-    "name": "bitcoin/bitcoin",
-    "url": "https://github.com/bitcoin/bitcoin",
-    "desc": "Bitcoin Core integration/staging tree",
-    "lang": "C++",
-    "stars": "91076 stars",
-    "topics": [
-      "bitcoin",
-      "c-plus-plus",
-      "cryptocurrency",
-      "cryptography",
-      "p2p"
-    ]
-  },
-  {
-    "name": "thesysdev/openui",
-    "url": "https://github.com/thesysdev/openui",
-    "desc": "The Open Standard for Generative UI",
-    "lang": "TypeScript",
-    "stars": "17323 stars",
-    "topics": [
-      "ag-ui",
-      "agent",
-      "agents",
-      "ai",
-      "generative-ui",
-      "javascript",
-      "langchain",
-      "llm",
-      "mastra",
-      "react"
-    ]
-  },
-  {
-    "name": "andrewyng/openworker",
-    "url": "https://github.com/andrewyng/openworker",
-    "desc": "<h1 align=\"center\">OpenWorker</h1> <p align=\"center\"><strong>A Desktop App for everyday work.<br>A Harness SDK to power your AI ideas.</strong></p>",
-    "lang": "Python",
-    "stars": "20479 stars",
-    "topics": []
-  },
-  {
-    "name": "Universidade-Livre/ciencia-da-computacao",
-    "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-    "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-    "lang": "Unknown",
-    "stars": "21338 stars",
-    "topics": [
-      "awesome-list",
-      "brasil",
-      "ciencia-da-computacao",
-      "computer-science",
-      "curriculo",
-      "cursos",
-      "hacktoberfest"
-    ]
-  },
-  {
-    "name": "ravindu644/Droidspaces-OSS",
-    "url": "https://github.com/ravindu644/Droidspaces-OSS",
-    "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-    "lang": "Kotlin",
-    "stars": "3129 stars",
-    "topics": [
-      "android",
-      "containerization",
-      "docker",
-      "droidspaces",
-      "kernelsu",
-      "lxc",
-      "namespaces",
-      "rooting"
-    ]
-  },
-  {
-    "name": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "desc": "Autonomous Hacking Agent for Red Team",
-    "lang": "Python",
-    "stars": "7251 stars",
-    "topics": [
-      "agent",
-      "ai",
-      "ai-penetration-testing",
-      "autonomous-exploit-testing",
-      "cybersecurity",
-      "generative-ai",
-      "hacking",
-      "langchain",
-      "langgraph",
-      "llm",
-      "pentest",
-      "pentesting"
-    ]
-  },
-  {
     "name": "Infisical/infisical",
     "url": "https://github.com/Infisical/infisical",
     "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "lang": "TypeScript",
-    "stars": "31437 stars",
+    "stars": "32036 stars",
     "topics": [
       "acme",
       "agents",
@@ -132,11 +29,130 @@
     ]
   },
   {
+    "name": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "lang": "Python",
+    "stars": "24517 stars",
+    "topics": [
+      "apple-silicon",
+      "inference-server",
+      "llm",
+      "macos",
+      "mlx",
+      "openai-api"
+    ]
+  },
+  {
+    "name": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "lang": "Python",
+    "stars": "81271 stars",
+    "topics": [
+      "agent",
+      "ai",
+      "chatgpt",
+      "deepseek",
+      "fine-tuning",
+      "gemma",
+      "image-generation",
+      "llama",
+      "llm",
+      "llms",
+      "openai",
+      "python",
+      "qwen",
+      "reinforcement-learning",
+      "self-hosted",
+      "stable-diffusion",
+      "text-to-speech",
+      "tts",
+      "ui",
+      "unsloth"
+    ]
+  },
+  {
+    "name": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "stars": "340594 stars",
+    "topics": []
+  },
+  {
+    "name": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "desc": "Bitcoin Core integration/staging tree",
+    "lang": "C++",
+    "stars": "91334 stars",
+    "topics": [
+      "bitcoin",
+      "c-plus-plus",
+      "cryptocurrency",
+      "cryptography",
+      "p2p"
+    ]
+  },
+  {
+    "name": "Niko1221/Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": "52122 stars",
+    "topics": []
+  },
+  {
+    "name": "ggml-org/llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "desc": "LLM inference in C/C++",
+    "lang": "C++",
+    "stars": "137685 stars",
+    "topics": [
+      "ggml"
+    ]
+  },
+  {
     "name": "cursor/plugins",
     "url": "https://github.com/cursor/plugins",
     "desc": "Cursor plugin specification and official plugins",
     "lang": "TypeScript",
-    "stars": "21693 stars",
+    "stars": "21935 stars",
+    "topics": []
+  },
+  {
+    "name": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "desc": "The Open Standard for Generative UI",
+    "lang": "TypeScript",
+    "stars": "18349 stars",
+    "topics": [
+      "ag-ui",
+      "agent",
+      "agents",
+      "ai",
+      "generative-ui",
+      "javascript",
+      "langchain",
+      "llm",
+      "mastra",
+      "react"
+    ]
+  },
+  {
+    "name": "Alishahryar1/free-claude-code",
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "lang": "Python",
+    "stars": "77386 stars",
+    "topics": []
+  },
+  {
+    "name": "figma/mcp-server-guide",
+    "url": "https://github.com/figma/mcp-server-guide",
+    "desc": "A guide on how to use the Figma MCP server",
+    "lang": "Python",
+    "stars": "2420 stars",
     "topics": []
   },
   {
@@ -144,7 +160,7 @@
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
     "desc": "Chrome DevTools for coding agents",
     "lang": "TypeScript",
-    "stars": "60660 stars",
+    "stars": "61037 stars",
     "topics": [
       "browser",
       "chrome",
@@ -157,17 +173,46 @@
     ]
   },
   {
-    "name": "TauricResearch/TradingAgents",
-    "url": "https://github.com/TauricResearch/TradingAgents",
-    "desc": "TradingAgents: Towards Agentic Finance Research",
-    "lang": "TypeScript",
-    "stars": "125209 stars",
+    "name": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "lang": "Unknown",
+    "stars": "134957 stars",
     "topics": [
-      "agent",
-      "finance",
-      "llm",
-      "multiagent",
-      "trading"
+      "awesome-list",
+      "design-md",
+      "design-system",
+      "design-tokens",
+      "figma",
+      "landing-page",
+      "vibe-coding",
+      "vibe-design",
+      "vibecoding"
+    ]
+  },
+  {
+    "name": "ArnasDon/wacrm",
+    "url": "https://github.com/ArnasDon/wacrm",
+    "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "lang": "TypeScript",
+    "stars": "3297 stars",
+    "topics": [
+      "crm",
+      "crm-template",
+      "mcp-server",
+      "nextjs",
+      "no-code",
+      "open-source-crm",
+      "sales-pipeline",
+      "self-hosted",
+      "shared-inbox",
+      "supabase",
+      "team-inbox",
+      "typescript",
+      "whatsapp",
+      "whatsapp-business-api",
+      "whatsapp-cloud-api",
+      "whatsapp-crm"
     ]
   }
 ]

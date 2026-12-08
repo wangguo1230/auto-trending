@@ -1,10 +1,18 @@
 [
   {
+    "name": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "lang": "Python",
+    "stars": "9337 stars",
+    "topics": []
+  },
+  {
     "name": "Niko1221/Strata",
     "url": "https://github.com/Niko1221/Strata",
     "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
     "lang": "C++",
-    "stars": "54387 stars",
+    "stars": "56878 stars",
     "topics": []
   },
   {
@@ -12,7 +20,7 @@
     "url": "https://github.com/bitcoin/bitcoin",
     "desc": "Bitcoin Core integration/staging tree",
     "lang": "C++",
-    "stars": "91782 stars",
+    "stars": "92147 stars",
     "topics": [
       "bitcoin",
       "c-plus-plus",
@@ -22,42 +30,30 @@
     ]
   },
   {
-    "name": "andrewyng/openworker",
-    "url": "https://github.com/andrewyng/openworker",
-    "desc": "<h1 align=\"center\">OpenWorker</h1> <p align=\"center\"><strong>A Desktop App for everyday work.<br>A Harness SDK to power your AI ideas.</strong></p>",
-    "lang": "Python",
-    "stars": "21503 stars",
-    "topics": []
-  },
-  {
-    "name": "jundot/omlx",
-    "url": "https://github.com/jundot/omlx",
-    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-    "lang": "Python",
-    "stars": "24806 stars",
+    "name": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "desc": "The Open Standard for Generative UI",
+    "lang": "TypeScript",
+    "stars": "20996 stars",
     "topics": [
-      "apple-silicon",
-      "inference-server",
+      "ag-ui",
+      "agent",
+      "agents",
+      "ai",
+      "generative-ui",
+      "javascript",
+      "langchain",
       "llm",
-      "macos",
-      "mlx",
-      "openai-api"
+      "mastra",
+      "react"
     ]
-  },
-  {
-    "name": "jesdga95/basalt",
-    "url": "https://github.com/jesdga95/basalt",
-    "desc": "Local inference engine optimized for NVIDIA Blackwell",
-    "lang": "C++",
-    "stars": "3522 stars",
-    "topics": []
   },
   {
     "name": "Infisical/infisical",
     "url": "https://github.com/Infisical/infisical",
     "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "lang": "TypeScript",
-    "stars": "32665 stars",
+    "stars": "33218 stars",
     "topics": [
       "acme",
       "agents",
@@ -82,28 +78,19 @@
     ]
   },
   {
-    "name": "ChromeDevTools/chrome-devtools-mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "desc": "Chrome DevTools for coding agents",
-    "lang": "TypeScript",
-    "stars": "61413 stars",
-    "topics": [
-      "browser",
-      "chrome",
-      "chrome-devtools",
-      "debugging",
-      "devtools",
-      "mcp",
-      "mcp-server",
-      "puppeteer"
-    ]
+    "name": "jesdga95/basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "stars": "4254 stars",
+    "topics": []
   },
   {
-    "name": "RinDig/icm-architect",
-    "url": "https://github.com/RinDig/icm-architect",
-    "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-    "lang": "Python",
-    "stars": "7498 stars",
+    "name": "magnitudedev/magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": "12198 stars",
     "topics": []
   },
   {
@@ -111,7 +98,7 @@
     "url": "https://github.com/unslothai/unsloth",
     "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "lang": "Python",
-    "stars": "81741 stars",
+    "stars": "82272 stars",
     "topics": [
       "agent",
       "ai",
@@ -136,47 +123,145 @@
     ]
   },
   {
-    "name": "thesysdev/openui",
-    "url": "https://github.com/thesysdev/openui",
-    "desc": "The Open Standard for Generative UI",
-    "lang": "TypeScript",
-    "stars": "19511 stars",
+    "name": "jundot/omlx",
+    "url": "https://github.com/jundot/omlx",
+    "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "lang": "Python",
+    "stars": "25075 stars",
     "topics": [
-      "ag-ui",
-      "agent",
-      "agents",
-      "ai",
-      "generative-ui",
-      "javascript",
-      "langchain",
+      "apple-silicon",
+      "inference-server",
       "llm",
-      "mastra",
-      "react"
+      "macos",
+      "mlx",
+      "openai-api"
     ]
   },
   {
-    "name": "ArnasDon/wacrm",
-    "url": "https://github.com/ArnasDon/wacrm",
-    "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-    "lang": "TypeScript",
-    "stars": "3637 stars",
+    "name": "lukasz-madon/awesome-remote-job",
+    "url": "https://github.com/lukasz-madon/awesome-remote-job",
+    "desc": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+    "lang": "Unknown",
+    "stars": "54767 stars",
     "topics": [
-      "crm",
-      "crm-template",
+      "awesome",
+      "awesome-list",
+      "list"
+    ]
+  },
+  {
+    "name": "flectar/mail",
+    "url": "https://github.com/flectar/mail",
+    "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "lang": "Rust",
+    "stars": "3314 stars",
+    "topics": [
+      "android",
+      "caldav",
+      "calendar",
+      "contacts",
+      "cross-platform",
+      "desktop-app",
+      "email",
+      "email-client",
+      "groupware",
+      "imap",
+      "ios",
+      "jmap",
+      "lightweight",
+      "linux",
+      "macos",
+      "mail-client",
+      "rust",
+      "slint",
+      "smtp",
+      "windows"
+    ]
+  },
+  {
+    "name": "jackwener/OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI",
+    "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "lang": "JavaScript",
+    "stars": "32440 stars",
+    "topics": [
+      "agent-browser",
+      "ai-agent",
+      "ai-agents",
+      "ai-tools",
+      "automation",
+      "browser-automation",
+      "browser-use",
+      "chrome-extension",
+      "claude-code",
+      "cli",
+      "cursor",
+      "developer-tools",
+      "mcp",
+      "opencli",
+      "playwright",
+      "web-automation"
+    ]
+  },
+  {
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "desc": "Chrome DevTools for coding agents",
+    "lang": "TypeScript",
+    "stars": "61909 stars",
+    "topics": [
+      "browser",
+      "chrome",
+      "chrome-devtools",
+      "debugging",
+      "devtools",
+      "mcp",
       "mcp-server",
-      "nextjs",
-      "no-code",
-      "open-source-crm",
-      "sales-pipeline",
-      "self-hosted",
-      "shared-inbox",
-      "supabase",
-      "team-inbox",
-      "typescript",
-      "whatsapp",
-      "whatsapp-business-api",
-      "whatsapp-cloud-api",
-      "whatsapp-crm"
+      "puppeteer"
+    ]
+  },
+  {
+    "name": "avelino/awesome-go",
+    "url": "https://github.com/avelino/awesome-go",
+    "desc": "A curated list of awesome Go frameworks, libraries and software",
+    "lang": "Go",
+    "stars": "198332 stars",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "go",
+      "golang",
+      "golang-library",
+      "hacktoberfest"
+    ]
+  },
+  {
+    "name": "tt-a1i/archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "lang": "JavaScript",
+    "stars": "105883 stars",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills",
+      "code-analysis",
+      "codex",
+      "coding-agents",
+      "deepseek-harness",
+      "developer-tools",
+      "diagrams",
+      "diagrams-as-code",
+      "dsh-plugin",
+      "flowchart",
+      "llm",
+      "mermaid",
+      "opencode",
+      "software-architecture",
+      "system-design",
+      "visualization"
     ]
   },
   {
@@ -184,7 +269,7 @@
     "url": "https://github.com/BitterSecurity/Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": "7932 stars",
+    "stars": "8774 stars",
     "topics": [
       "agent",
       "ai",

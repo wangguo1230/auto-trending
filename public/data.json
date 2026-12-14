@@ -4,7 +4,7 @@
     "url": "https://github.com/mksglu/context-mode",
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "lang": "JavaScript",
-    "stars": "38290 stars",
+    "stars": "39798 stars",
     "topics": [
       "antigravity",
       "claude",
@@ -29,96 +29,38 @@
     ]
   },
   {
-    "name": "zed-industries/gpui",
-    "url": "https://github.com/zed-industries/gpui",
-    "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-    "lang": "Rust",
-    "stars": "6218 stars",
+    "name": "DietrichGebert/ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "lang": "JavaScript",
+    "stars": "212774 stars",
     "topics": [
-      "cross-platform",
-      "desktop",
-      "framework",
-      "gpu",
-      "gpu-acceleration",
-      "gpui",
-      "gui",
-      "mobile",
-      "rust",
-      "web"
-    ]
-  },
-  {
-    "name": "langbot-app/LangBot",
-    "url": "https://github.com/langbot-app/LangBot",
-    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "lang": "Python",
-    "stars": "24222 stars",
-    "topics": [
-      "agent",
-      "coze",
-      "deepseek",
-      "dify",
-      "dingtalk",
-      "discord",
-      "feishu",
-      "kook",
-      "langbot",
-      "lark",
-      "line",
-      "llm",
-      "n8n",
-      "ollama",
-      "openai",
-      "plugins",
-      "qq",
-      "rag",
-      "telegram",
-      "wechat"
-    ]
-  },
-  {
-    "name": "BaaRai/ARTEX",
-    "url": "https://github.com/BaaRai/ARTEX",
-    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "lang": "Go",
-    "stars": "39664 stars",
-    "topics": [
-      "ai",
+      "agent-skills",
       "ai-agents",
-      "artex",
-      "autonomous-agents",
-      "bug-bounty",
-      "docker",
-      "golang",
-      "linux",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "cursor-rules",
+      "developer-tools",
       "llm",
-      "mcp",
-      "nextjs",
-      "penetration-testing",
-      "pentest",
-      "postgresql",
-      "rea",
-      "red-team",
-      "security",
-      "security-automation",
-      "sqlite",
-      "typescript"
+      "prompt-engineering",
+      "yagni"
     ]
-  },
-  {
-    "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "desc": "<p float=\"middle\"> <img alt=\"Tree tab\" src=\"https://github.com/user-attachments/assets/225bf25f-1ac4-4639-b280-565a24d2a2fc\" width=\"48%\" />",
-    "lang": "Lua",
-    "stars": "2235 stars",
-    "topics": []
   },
   {
     "name": "cloudflare/security-audit-skill",
     "url": "https://github.com/cloudflare/security-audit-skill",
     "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "lang": "JavaScript",
-    "stars": "86536 stars",
+    "stars": "87411 stars",
+    "topics": []
+  },
+  {
+    "name": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "lang": "TypeScript",
+    "stars": "13750 stars",
     "topics": []
   },
   {
@@ -126,7 +68,7 @@
     "url": "https://github.com/koala73/worldmonitor",
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "lang": "TypeScript",
-    "stars": "93744 stars",
+    "stars": "94597 stars",
     "topics": [
       "agent",
       "ai",
@@ -144,19 +86,47 @@
     ]
   },
   {
-    "name": "CopilotKit/OpenBot",
-    "url": "https://github.com/CopilotKit/OpenBot",
-    "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "name": "KeygraphHQ/shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "lang": "TypeScript",
-    "stars": "15647 stars",
+    "stars": "53743 stars",
     "topics": [
-      "ag-ui",
-      "agent-governance",
-      "ai-agents",
-      "browser-automation",
-      "copilotkit",
-      "generative-ui",
-      "mcp"
+      "ai-penetration-testing",
+      "ai-security",
+      "api-security",
+      "appsec",
+      "ci-cd",
+      "cybersecurity",
+      "devsecops",
+      "ethical-hacking",
+      "offensive-security",
+      "owasp",
+      "penetration-testing",
+      "pentesting",
+      "pentesting-tools",
+      "red-teaming",
+      "sarif",
+      "security",
+      "security-audit",
+      "security-automation",
+      "security-testing",
+      "security-tools"
+    ]
+  },
+  {
+    "name": "AlexsJones/llmfit",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "lang": "Rust",
+    "stars": "40488 stars",
+    "topics": [
+      "gguf",
+      "llm",
+      "localai",
+      "mlx",
+      "skill",
+      "unsloth"
     ]
   },
   {
@@ -164,7 +134,7 @@
     "url": "https://github.com/NousResearch/hermes-agent",
     "desc": "The agent that grows with you",
     "lang": "Python",
-    "stars": "271322 stars",
+    "stars": "271953 stars",
     "topics": [
       "ai",
       "ai-agent",
@@ -182,46 +152,79 @@
     ]
   },
   {
-    "name": "DietrichGebert/ponytail",
-    "url": "https://github.com/DietrichGebert/ponytail",
-    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "lang": "JavaScript",
-    "stars": "211073 stars",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "claude",
-      "claude-code",
-      "claude-code-plugin",
-      "cursor-rules",
-      "developer-tools",
-      "llm",
-      "prompt-engineering",
-      "yagni"
-    ]
-  },
-  {
-    "name": "weave-os/router",
-    "url": "https://github.com/weave-os/router",
-    "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-    "lang": "Go",
-    "stars": "6406 stars",
-    "topics": [
-      "agentic-coding",
-      "ai-gateway",
-      "anthropic",
-      "claude-code",
-      "codex",
-      "model-router",
-      "openai-compatible"
-    ]
-  },
-  {
-    "name": "twobirdsfly/Hentai-Park",
-    "url": "https://github.com/twobirdsfly/Hentai-Park",
-    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "lang": "TypeScript",
-    "stars": "10420 stars",
+    "name": "shiyu-coder/Kronos",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "lang": "Python",
+    "stars": "49226 stars",
     "topics": []
+  },
+  {
+    "name": "MervinPraison/PraisonAI",
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "lang": "Python",
+    "stars": "10456 stars",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agent-framework",
+      "ai-agent-sdk",
+      "ai-agents",
+      "ai-agents-sdk",
+      "aiagents",
+      "air-gapped",
+      "framework",
+      "llm",
+      "multi-agent",
+      "multi-agent-system",
+      "multi-agents",
+      "on-premise",
+      "openclaw",
+      "private-ai",
+      "python",
+      "regulated-industries",
+      "self-hosted"
+    ]
+  },
+  {
+    "name": "antoniaci/blackbird",
+    "url": "https://github.com/antoniaci/blackbird",
+    "desc": "An OSINT tool to search for accounts by username and email in social networks.",
+    "lang": "Python",
+    "stars": "11142 stars",
+    "topics": [
+      "cybersecurity",
+      "osint",
+      "pentesting",
+      "python"
+    ]
+  },
+  {
+    "name": "abhinavxd/libredesk",
+    "url": "https://github.com/abhinavxd/libredesk",
+    "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "lang": "Go",
+    "stars": "4545 stars",
+    "topics": [
+      "ai-agent",
+      "chat-widget",
+      "customer-service",
+      "customer-success",
+      "customer-support",
+      "customer-support-automation",
+      "golang",
+      "helpcenter",
+      "helpdesk",
+      "intercom",
+      "knowledge-base",
+      "livechat",
+      "omnichannel",
+      "self-hosted",
+      "support",
+      "ticketing-system",
+      "vue",
+      "zendesk"
+    ]
   }
 ]

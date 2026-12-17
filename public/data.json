@@ -1,23 +1,23 @@
 [
   {
-    "name": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "desc": "Autonomous Hacking Agent for Red Team",
-    "lang": "Python",
-    "stars": "17028 stars",
+    "name": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": "10231 stars",
+    "topics": []
+  },
+  {
+    "name": "danieldaeschle/rusty-teams",
+    "url": "https://github.com/danieldaeschle/rusty-teams",
+    "desc": "A fast, native Microsoft Teams chat client.",
+    "lang": "Rust",
+    "stars": "2661 stars",
     "topics": [
-      "agent",
-      "ai",
-      "ai-penetration-testing",
-      "autonomous-exploit-testing",
-      "cybersecurity",
-      "generative-ai",
-      "hacking",
-      "langchain",
-      "langgraph",
-      "llm",
-      "pentest",
-      "pentesting"
+      "artcraft",
+      "gpui",
+      "ms-teams",
+      "rust"
     ]
   },
   {
@@ -25,7 +25,7 @@
     "url": "https://github.com/heygen-com/hyperframes",
     "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "lang": "TypeScript",
-    "stars": "107666 stars",
+    "stars": "108735 stars",
     "topics": [
       "agent-skills",
       "ai",
@@ -50,25 +50,78 @@
     ]
   },
   {
-    "name": "NousResearch/hermes-agent",
-    "url": "https://github.com/NousResearch/hermes-agent",
-    "desc": "The agent that grows with you",
-    "lang": "Python",
-    "stars": "273310 stars",
+    "name": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": "71446 stars",
     "topics": [
+      "agentic-ai",
+      "agentic-coding",
+      "agentic-engineering",
+      "agentic-workflow",
       "ai",
-      "ai-agent",
       "ai-agents",
       "anthropic",
-      "chatgpt",
+      "best-practices",
+      "boris",
       "claude",
+      "claude-ai",
       "claude-code",
-      "codex",
-      "hermes",
-      "hermes-agent",
+      "claude-code-agents",
+      "claude-code-best-practices",
+      "claude-code-commands",
+      "claude-code-skills",
+      "context-engineering",
+      "pakistan",
+      "pakistani-developer",
+      "vibe-coding"
+    ]
+  },
+  {
+    "name": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "stars": "349748 stars",
+    "topics": []
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": "18084 stars",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-penetration-testing",
+      "autonomous-exploit-testing",
+      "cybersecurity",
+      "generative-ai",
+      "hacking",
+      "langchain",
+      "langgraph",
       "llm",
-      "nous-research",
-      "openai"
+      "pentest",
+      "pentesting"
+    ]
+  },
+  {
+    "name": "Zaneris/passenger",
+    "url": "https://github.com/Zaneris/passenger",
+    "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "lang": "C#",
+    "stars": "1923 stars",
+    "topics": [
+      "avalonia",
+      "csharp",
+      "debugger",
+      "dotnet",
+      "ide",
+      "mcp",
+      "profiler",
+      "roslyn"
     ]
   },
   {
@@ -76,7 +129,7 @@
     "url": "https://github.com/horizon-rust/horizon",
     "desc": "Minecraft 26.3 rewritten in Rust.",
     "lang": "Rust",
-    "stars": "14392 stars",
+    "stars": "14880 stars",
     "topics": [
       "game-engine",
       "gamedev",
@@ -91,94 +144,76 @@
     ]
   },
   {
-    "name": "twobirdsfly/Hentai-Park",
-    "url": "https://github.com/twobirdsfly/Hentai-Park",
-    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "lang": "TypeScript",
-    "stars": "18153 stars",
-    "topics": []
-  },
-  {
-    "name": "obra/superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "desc": "An agentic skills framework & software development methodology that works.",
-    "lang": "Shell",
-    "stars": "338866 stars",
-    "topics": [
-      "ai",
-      "brainstorming",
-      "coding",
-      "obra",
-      "sdlc",
-      "skills",
-      "subagent-driven-development",
-      "superpowers"
-    ]
-  },
-  {
-    "name": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "lang": "JavaScript",
-    "stars": "41517 stars",
-    "topics": [
-      "antigravity",
-      "claude",
-      "claude-code",
-      "claude-code-hooks",
-      "claude-code-plugins",
-      "claude-code-skill",
-      "codex",
-      "codex-cli",
-      "context-mode",
-      "copilot",
-      "cursor-plugin",
-      "kiro",
-      "mcp",
-      "mcp-server",
-      "mcp-tools",
-      "openclaw",
-      "opencode",
-      "pi-agent",
-      "skills",
-      "zed-extension"
-    ]
-  },
-  {
-    "name": "shiyu-coder/Kronos",
-    "url": "https://github.com/shiyu-coder/Kronos",
-    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "name": "jamwithai/production-agentic-rag-course",
+    "url": "https://github.com/jamwithai/production-agentic-rag-course",
+    "desc": "<div align=\"center\"> <h3>A Learner-Focused Journey into Production RAG Systems</h3>",
     "lang": "Python",
-    "stars": "49614 stars",
+    "stars": "10955 stars",
     "topics": []
   },
   {
-    "name": "mattpocock/skills",
-    "url": "https://github.com/mattpocock/skills",
-    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-    "lang": "Shell",
-    "stars": "348868 stars",
-    "topics": []
-  },
-  {
-    "name": "danieldaeschle/rusty-teams",
-    "url": "https://github.com/danieldaeschle/rusty-teams",
-    "desc": "A fast, native Microsoft Teams chat client.",
-    "lang": "Rust",
-    "stars": "2173 stars",
+    "name": "vllm-project/vllm-ascend",
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "lang": "Python",
+    "stars": "3385 stars",
     "topics": [
-      "artcraft",
-      "gpui",
-      "ms-teams",
-      "rust"
+      "inference",
+      "llm",
+      "llm-serving",
+      "llmops",
+      "mlops",
+      "model-serving",
+      "transformer",
+      "vllm"
     ]
   },
   {
-    "name": "openai/plugins",
-    "url": "https://github.com/openai/plugins",
-    "desc": "OpenAI Plugins",
-    "lang": "JavaScript",
-    "stars": "9435 stars",
-    "topics": []
+    "name": "aquasecurity/trivy",
+    "url": "https://github.com/aquasecurity/trivy",
+    "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "lang": "Go",
+    "stars": "40530 stars",
+    "topics": [
+      "containers",
+      "devsecops",
+      "docker",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "iac",
+      "infrastructure-as-code",
+      "kubernetes",
+      "misconfiguration",
+      "security",
+      "security-tools",
+      "vulnerability",
+      "vulnerability-detection",
+      "vulnerability-scanners"
+    ]
+  },
+  {
+    "name": "gofiber/fiber",
+    "url": "https://github.com/gofiber/fiber",
+    "desc": "⚡️ Express inspired web framework written in Go",
+    "lang": "Go",
+    "stars": "40729 stars",
+    "topics": [
+      "express",
+      "expressjs",
+      "fast",
+      "fiber",
+      "flexible",
+      "framework",
+      "friendly",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "hacktoberfest2020",
+      "nodejs",
+      "performance",
+      "rest-api",
+      "web"
+    ]
   }
 ]
